@@ -11,6 +11,9 @@ This app is built with Next.js 16 (App Router), React 19, TypeScript, and Tailwi
 - [[Data Layer]]
 - [[Next.js 16 and Performance]]
 - [[Testing and Quality]]
+- [[Deployment]]
+- [[Environment Variables]]
+- [[Troubleshooting]]
 
 ## Repository Areas
 
@@ -25,4 +28,3 @@ This app is built with Next.js 16 (App Router), React 19, TypeScript, and Tailwi
 2. Client-only code hydrates interactive features.
 3. API access is centralized in `lib/api.ts` and `lib/server-api.ts`.
 4. Caching and Suspense are used to keep rendering fast.
-
